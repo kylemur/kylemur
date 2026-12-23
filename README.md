@@ -30,12 +30,12 @@ I'm Kyle Murdock, an Embedded Software Engineer. Welcome to my GitHub profile!
 </div>
 - Skills: Embedded systems, Full-stack web development, Machine learning, Mobile app development 
 
-## GitHub Statistics
+<!-- ## GitHub Statistics -->
 
-<!-- ![My GitHub Stats](https://github-readme-stats.vercel.app/api/?username=kylemur&count_private=true&theme=tokyonight&show_icons=true) -->
-![My GitHub Stats](https://github-readme-stats-beryl-eight-97.vercel.app/api?username=kylemur&theme=tokyonight&showicons=true)
-<!-- ![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=kylemur&langs_count=5&theme=tokyonight) -->
-![My GitHub Language Stats](https://github-readme-stats-beryl-eight-97.vercel.app/api/top-langs/?username=kylemur&langs_count=5&theme=tokyonight)
+<!-- <!-- ![My GitHub Stats](https://github-readme-stats.vercel.app/api/?username=kylemur&count_private=true&theme=tokyonight&show_icons=true) --> -->
+<!-- ![My GitHub Stats](https://github-readme-stats-beryl-eight-97.vercel.app/api?username=kylemur&theme=tokyonight&showicons=true) -->
+<!-- <!-- ![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=kylemur&langs_count=5&theme=tokyonight) --> -->
+<!-- ![My GitHub Language Stats](https://github-readme-stats-beryl-eight-97.vercel.app/api/top-langs/?username=kylemur&langs_count=5&theme=tokyonight) -->
 
 ## Let's Connect!
 
